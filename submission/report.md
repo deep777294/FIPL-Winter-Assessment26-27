@@ -101,3 +101,4 @@ I also tested 20 latency samples. Average latency was 7.4 ms and P95 latency was
 I assumed that the provided past tickets and module notes were the main trusted sources for generating solutions.
 I treated tickets with missing information as eligible for initial AI guidance  while avoiding assumptions about the root cause. 
 I also assumed that the CLI role and developer assignment arguments were for demonstration purposes  not production authentication. Finally I measured latency using 20 local practice-ticket samples.
+As next steps, I would improve module classification by adding better keywords and testing more ticket examples.I would also add proper user authentication to protect technical information and test the system on a larger dataset.
