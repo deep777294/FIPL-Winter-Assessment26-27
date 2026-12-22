@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .venv/
 index/
+# Generated files and local test data
+predictions.jsonl
+technical_predictions.jsonl
+my_tickets.jsonl
+technical_test.jsonl
+solution/ticket_index.json
